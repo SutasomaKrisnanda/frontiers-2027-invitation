@@ -1,6 +1,6 @@
 import { useState, useCallback } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
-import { Copy, Check, Smartphone, Sparkles } from 'lucide-react';
+import { Copy, Check, Smartphone } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 /**
@@ -8,7 +8,7 @@ import { motion } from 'framer-motion';
  * Displays a dynamic QR code of window.location.href (preserving `?to=`)
  * styled harmoniously with the Botanical Scrapbook theme.
  */
-export function DesktopQRGate({ guestName, hasCustomGuest, viewportWidth }) {
+export function DesktopQRGate({ guestName, hasCustomGuest }) {
   const [copied, setCopied] = useState(false);
 
   const currentUrl =
@@ -181,14 +181,6 @@ export function DesktopQRGate({ guestName, hasCustomGuest, viewportWidth }) {
               </>
             )}
           </button>
-
-          {/* Subtle viewport hint for developer inspection */}
-          <p className="mt-3.5 inline-flex items-center gap-1 text-[11px] text-mocha-text/65">
-            <Sparkles className="w-3 h-3 text-blush-deep/80" />
-            <span>
-              Layar saat ini {viewportWidth}px (&gt; 540px) · Gunakan mode Mobile DevTools untuk preview langsung
-            </span>
-          </p>
         </div>
       </motion.main>
     </div>

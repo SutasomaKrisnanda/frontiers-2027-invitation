@@ -24,7 +24,7 @@ function clampVolume(value) {
  * - While the voice note plays, any running BGM is automatically ducked
  *   (faded down to BGM_DUCK_VOLUME) so the two never clash.
  * - Leaving View 2 for View 3 stops the voice note and fades BGM in smoothly
- *   to BGM_NORMAL_VOLUME (loop) with a mute/unmute toggle.
+ *   to BGM_NORMAL_VOLUME (loop) with a play/pause toggle.
  */
 export function useAudioManager() {
   const voiceRef = useRef(null);
@@ -35,7 +35,6 @@ export function useAudioManager() {
 
   const [isAudioUnlocked, setIsAudioUnlocked] = useState(false);
   const [isBgmPlaying, setIsBgmPlaying] = useState(false);
-  const [isBgmMuted, setIsBgmMuted] = useState(false);
   const [isVoicePlaying, setIsVoicePlaying] = useState(false);
 
   const cancelBgmFade = useCallback(() => {
@@ -227,7 +226,6 @@ export function useAudioManager() {
 
     cancelBgmFade();
     bgm.muted = false;
-    setIsBgmMuted(false);
     bgm.loop = true;
 
     if (!bgm.paused) {
@@ -289,8 +287,11 @@ export function useAudioManager() {
   );
 
   /**
-   * Mute/unmute BGM. If playback was blocked by autoplay policy (paused),
-   * a user tap on the controller starts the music instead.
+   * Pause / resume BGM from the View 3 controller.
+   * - Paused: pauses playback in place (position preserved) so the next tap
+   *   resumes seamlessly.
+   * - Playing (including after autoplay was blocked): starts/resumes the track
+   *   with a smooth fade-in from silence.
    */
   const toggleBgm = useCallback(async () => {
     const bgm = bgmRef.current;
@@ -299,11 +300,12 @@ export function useAudioManager() {
     if (bgm.paused) {
       cancelBgmFade();
       bgm.muted = false;
-      setIsBgmMuted(false);
+      bgm.loop = true;
       bgm.volume = 0;
       try {
         await bgm.play();
         if (bgmRef.current !== bgm || bgm.paused) return;
+        setIsBgmPlaying(true);
         fadeBgmTo(BGM_NORMAL_VOLUME, BGM_FADE_IN_MS);
       } catch {
         setIsBgmPlaying(false);
@@ -312,9 +314,10 @@ export function useAudioManager() {
       return;
     }
 
-    const nextMuted = !bgm.muted;
-    bgm.muted = nextMuted;
-    setIsBgmMuted(nextMuted);
+    cancelBgmFade();
+    bgm.pause();
+    bgm.volume = BGM_NORMAL_VOLUME;
+    setIsBgmPlaying(false);
   }, [cancelBgmFade, fadeBgmTo]);
 
   /**
@@ -348,7 +351,6 @@ export function useAudioManager() {
 
     setIsVoicePlaying(false);
     setIsBgmPlaying(false);
-    setIsBgmMuted(false);
   }, [cancelBgmFade]);
 
   return {
@@ -356,7 +358,6 @@ export function useAudioManager() {
     bgmRef,
     isAudioUnlocked,
     isBgmPlaying,
-    isBgmMuted,
     isVoicePlaying,
     setIsBgmPlaying,
     setIsVoicePlaying,

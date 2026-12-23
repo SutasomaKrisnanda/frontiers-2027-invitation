@@ -8,12 +8,11 @@ import { CoverEnvelopeView } from './components/view1/CoverEnvelopeView';
 import { VoiceNoteView } from './components/view2/VoiceNoteView';
 import { LongLetterView } from './components/view3/LongLetterView';
 import { AudioController } from './components/shared/AudioController';
-import { StageOneTestNav } from './components/shared/StageOneTestNav';
 
 const VIEW_TRANSITION_EASE = [0.22, 1, 0.36, 1];
 
 export default function App() {
-  const { isMobileViewport, viewportWidth } = useViewportGate(540);
+  const { isMobileViewport } = useViewportGate(540);
   const { guestName, hasCustomGuest, roleLabel } = useGuestName(
     'Fungsionaris Hermestha'
   );
@@ -27,7 +26,6 @@ export default function App() {
     toggleBgm,
     stopVoiceNote,
     isBgmPlaying,
-    isBgmMuted,
   } = useAudioManager();
   const shouldReduceMotion = useReducedMotion();
 
@@ -69,7 +67,6 @@ export default function App() {
       <DesktopQRGate
         guestName={guestName}
         hasCustomGuest={hasCustomGuest}
-        viewportWidth={viewportWidth}
       />
     );
   }
@@ -88,9 +85,6 @@ export default function App() {
 
   return (
     <div className="relative w-full min-h-[100svh] max-w-[540px] mx-auto overflow-x-hidden bg-blush-bg">
-      {/* Temporary Stage-1 Navigation Control for testing View transitions */}
-      <StageOneTestNav activeView={activeView} onNavigate={handleNavigate} />
-
       <AnimatePresence mode="wait" initial={false}>
         {activeView === 'view1' && (
           <motion.main
@@ -148,11 +142,7 @@ export default function App() {
       {/* Floating BGM equalizer controller for View 3 */}
       <AnimatePresence>
         {activeView === 'view3' && (
-          <AudioController
-            isPlaying={isBgmPlaying}
-            isMuted={isBgmMuted}
-            onToggle={toggleBgm}
-          />
+          <AudioController isPlaying={isBgmPlaying} onToggle={toggleBgm} />
         )}
       </AnimatePresence>
     </div>
