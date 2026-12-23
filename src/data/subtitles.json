@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "start": 0.5,
+    "end": 1.5,
+    "text": "Hai."
+  },
+  {
+    "id": 2,
+    "start": 1.7,
+    "end": 4.3,
+    "text": "Kalau kamu lagi dengerin pesan ini,"
+  },
+  {
+    "id": 3,
+    "start": 4.4,
+    "end": 8.1,
+    "text": "berarti kamu itu orang yang aku pengen banget hadir"
+  },
+  {
+    "id": 4,
+    "start": 8.2,
+    "end": 10.0,
+    "text": "di hari spesial kita,"
+  },
+  {
+    "id": 5,
+    "start": 10.0,
+    "end": 12.8,
+    "text": "di kegiatan Frontiers 2027."
+  },
+  {
+    "id": 6,
+    "start": 14.1,
+    "end": 18.4,
+    "text": "Makasih ya, udah jadi bagian dari cerita kami di sini."
+  },
+  {
+    "id": 7,
+    "start": 19.5,
+    "end": 22.7,
+    "text": "Jadi, pokoknya kamu harus datang."
+  },
+  {
+    "id": 8,
+    "start": 22.9,
+    "end": 25.9,
+    "text": "Kita semua tunggu kamu di sana."
+  }
+]

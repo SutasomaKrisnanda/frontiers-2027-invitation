@@ -1,0 +1,30 @@
+:root {
+  /* Color Palette — Blueprint Section 2.1 */
+  --color-grass-base: #5E8B22;
+  --color-kraft-main: #C3A280;
+  --color-wax-seal: #5C3222;
+  --color-hermestha-blue: #232A8A;
+  --color-blush-bg: #FCEAE9;
+  --color-blush-pill: #EBB9C4;
+  --color-blush-deep: #D6889B;
+  --color-mocha-text: #9E7E63;
+  --color-peach-wave: #E8CFAF;
+  --color-paper-cream: #F6F2E9;
+  --color-wood-dark: #261A13;
+  --color-heart-red: #D96B6B;
+  --color-sky-top: #1C2E35;
+  --color-sky-bottom: #8ED1E8;
+  --color-frontiers-pink: #FF6EB4;
+  --color-asphalt: #4E5363;
+
+  /* Typography */
+  --font-script: 'Pinyon Script', 'Great Vibes', cursive;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+
+  /* Layout & Motion Tokens */
+  --viewport-mobile-max: 540px;
+  --space-view-x: 1.25rem;
+  --space-view-y: 1.75rem;
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+}
