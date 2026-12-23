@@ -70,7 +70,7 @@ export function VoiceNoteView({ voiceRef, onBeforeVoicePlay, onNavigate }) {
 
   return (
     <section
-      aria-label="Pesan suara dari Ketua Hermestha untukmu"
+      aria-label="Pesan suara dari Panitia Frontiers 2027 untukmu"
       className="relative w-full min-h-[100svh] overflow-x-hidden bg-blush-bg text-mocha-text flex flex-col"
     >
       <main className="flex-1 w-full max-w-[400px] mx-auto px-6 pt-[calc(env(safe-area-inset-top,0px)+2.5rem)] pb-8 flex flex-col items-center justify-center text-center">
@@ -83,7 +83,7 @@ export function VoiceNoteView({ voiceRef, onBeforeVoicePlay, onNavigate }) {
             dari
           </span>
           <h1 className="font-sans text-[31px] font-bold leading-none tracking-tight text-mocha-text">
-            Ketua
+            Ketua Panitia
           </h1>
         </motion.div>
 

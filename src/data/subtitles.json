@@ -1,50 +1,44 @@
 [
   {
     "id": 1,
-    "start": 0.5,
-    "end": 1.5,
-    "text": "Hai."
+    "start": 0.2,
+    "end": 1.0,
+    "text": "Hai,"
   },
   {
     "id": 2,
-    "start": 1.7,
-    "end": 4.3,
-    "text": "Kalau kamu lagi dengerin pesan ini,"
+    "start": 1.1,
+    "end": 3.0,
+    "text": "kalau kamu mendengarkan pesan ini,"
   },
   {
     "id": 3,
-    "start": 4.4,
-    "end": 8.1,
-    "text": "berarti kamu itu orang yang aku pengen banget hadir"
+    "start": 3.2,
+    "end": 5.8,
+    "text": "berarti kamu adalah orang yang ingin kami ajak"
   },
   {
     "id": 4,
-    "start": 8.2,
-    "end": 10.0,
-    "text": "di hari spesial kita,"
+    "start": 5.9,
+    "end": 8.6,
+    "text": "untuk menjadi bagian dari cerita terakhir perjalanan kita."
   },
   {
     "id": 5,
-    "start": 10.0,
-    "end": 12.8,
-    "text": "di kegiatan Frontiers 2027."
+    "start": 9.0,
+    "end": 10.6,
+    "text": "Dua hari, satu malam,"
   },
   {
     "id": 6,
-    "start": 14.1,
-    "end": 18.4,
-    "text": "Makasih ya, udah jadi bagian dari cerita kami di sini."
+    "start": 10.8,
+    "end": 12.8,
+    "text": "dan kenangan yang akan kita bawa pulang."
   },
   {
     "id": 7,
-    "start": 19.5,
-    "end": 22.7,
-    "text": "Jadi, pokoknya kamu harus datang."
-  },
-  {
-    "id": 8,
-    "start": 22.9,
-    "end": 25.9,
-    "text": "Kita semua tunggu kamu di sana."
+    "start": 13.2,
+    "end": 15.8,
+    "text": "Sampai bertemu di Frontiers 2027."
   }
 ]
