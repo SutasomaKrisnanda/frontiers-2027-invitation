@@ -36,20 +36,20 @@ export function SubtitleTrack({ currentTime = 0, className = '' }) {
 
   const layerMotion = shouldReduceMotion
     ? {
-        initial: { opacity: 0 },
-        animate: { opacity: 1 },
-        exit: { opacity: 0 },
-        transition: { duration: 0.15 },
-      }
+      initial: { opacity: 0 },
+      animate: { opacity: 1 },
+      exit: { opacity: 0 },
+      transition: { duration: 0.15 },
+    }
     : {
-        initial: { opacity: 0, y: 10 },
-        animate: { opacity: 1, y: 0 },
-        exit: { opacity: 0, y: -8 },
-        transition: { duration: 0.28, ease: EASE_SMOOTH },
-      };
+      initial: { opacity: 0, y: 10 },
+      animate: { opacity: 1, y: 0 },
+      exit: { opacity: 0, y: -8 },
+      transition: { duration: 0.28, ease: EASE_SMOOTH },
+    };
 
   const layerClass =
-    'absolute inset-0 flex items-center justify-center px-1 font-sans text-[26px] xs:text-[31px] leading-[1.32] font-medium italic tracking-[-0.01em] text-mocha-text text-center text-balance break-words';
+    'absolute inset-0 flex items-center justify-center px-1 font-sans text-[22px] xs:text-[22px] leading-[1.32] font-medium italic tracking-[-0.01em] text-mocha-text text-center text-balance break-words';
 
   return (
     <div

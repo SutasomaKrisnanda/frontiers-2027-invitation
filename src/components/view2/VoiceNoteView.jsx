@@ -73,22 +73,22 @@ export function VoiceNoteView({ voiceRef, onBeforeVoicePlay, onNavigate }) {
       aria-label="Pesan suara dari Panitia Frontiers 2027 untukmu"
       className="relative w-full min-h-[100svh] overflow-x-hidden bg-blush-bg text-mocha-text flex flex-col"
     >
-      <main className="flex-1 w-full max-w-[400px] mx-auto px-6 pt-[calc(env(safe-area-inset-top,0px)+2.5rem)] pb-8 flex flex-col items-center justify-center text-center">
+      <main className="flex-1 w-full max-w-[400px] mx-auto px-6 pt-[calc(env(safe-area-inset-top,0px)+2.5rem)] pb-2 flex flex-col items-center justify-center text-center">
         {/* Sender */}
         <motion.div
           {...rise(0)}
           className="flex items-baseline justify-center gap-2"
         >
-          <span className="font-sans text-[26px] font-normal leading-none text-mocha-text/85">
+          <span className="font-sans text-[15px] font-normal leading-none text-mocha-text/85">
             dari
           </span>
-          <h1 className="font-sans text-[31px] font-bold leading-none tracking-tight text-mocha-text">
+          <h1 className="font-sans text-[17px] font-bold leading-none tracking-tight text-mocha-text">
             Ketua Panitia
           </h1>
         </motion.div>
 
         {/* Synchronized subtitle */}
-        <motion.div {...rise(0.12)} className="w-full mt-6">
+        <motion.div {...rise(0.12)} className="w-full">
           <SubtitleTrack currentTime={currentTime} />
         </motion.div>
 
