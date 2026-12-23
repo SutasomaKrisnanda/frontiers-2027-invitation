@@ -95,6 +95,7 @@ export function VoiceNoteView({ voiceRef, onBeforeVoicePlay, onNavigate }) {
         {/* Voice note player + seek */}
         <motion.div {...rise(0.24)} className="w-full mt-8">
           <WaveformPlayer
+            audioRef={voiceRef}
             isPlaying={isPlaying}
             currentTime={currentTime}
             duration={duration}
