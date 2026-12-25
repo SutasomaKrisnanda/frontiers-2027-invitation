@@ -4,6 +4,7 @@ import { ArrowUp } from 'lucide-react';
 import { SectionHero03a } from './SectionHero03a';
 import { SectionCalendar03b } from './SectionCalendar03b';
 import { SectionStay03c } from './SectionStay03c';
+import { SectionRegistrationCta } from './SectionRegistrationCta';
 import { SectionClosing03d } from './SectionClosing03d';
 
 const EASE_SMOOTH = [0.22, 1, 0.36, 1];
@@ -45,6 +46,7 @@ export function LongLetterView({ guestName }) {
       <SectionHero03a />
       <SectionCalendar03b />
       <SectionStay03c />
+      <SectionRegistrationCta />
       <SectionClosing03d />
 
       {/* Optional floating shortcut back to the top of the letter */}

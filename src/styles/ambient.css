@@ -294,6 +294,20 @@
   mask-composite: intersect;
 }
 
+/* Scrapbook boarding-pass ticket for the 03c -> 03d registration bridge:
+   punches semicircular notches at both ends of the 54px stub perforation. */
+.ticket-perforated {
+  --ticket-notch: 11px;
+  -webkit-mask:
+    radial-gradient(circle var(--ticket-notch) at 0 calc(100% - 54px), transparent 96%, #000 100%),
+    radial-gradient(circle var(--ticket-notch) at 100% calc(100% - 54px), transparent 96%, #000 100%);
+  -webkit-mask-composite: source-in;
+  mask:
+    radial-gradient(circle var(--ticket-notch) at 0 calc(100% - 54px), transparent 96%, #000 100%),
+    radial-gradient(circle var(--ticket-notch) at 100% calc(100% - 54px), transparent 96%, #000 100%);
+  mask-composite: intersect;
+}
+
 /* Soft white halo behind the pink "Frontiers" wordmark (03d) */
 .frontiers-glow {
   text-shadow:
